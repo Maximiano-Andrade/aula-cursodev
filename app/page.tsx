@@ -26,7 +26,7 @@ export default async function Page() {
       <ConfettiOnLoad />
       <main className="mx-auto max-w-2xl px-6 text-center">
         <h1 className="text-[clamp(2rem,6vw,3.5rem)] font-bold tracking-[0.04em] uppercase">
-          Em Construção
+          Em Manutenção
         </h1>
         <p className="mt-6 text-lg leading-relaxed text-[#f2efe8]/90">
           Estamos neste exato momento reconstruindo o TabNews, um lugar na
