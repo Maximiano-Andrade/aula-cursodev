@@ -10,10 +10,14 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "prepare": "husky",
-    "test": "next build && vitest run"
+    "test": "next build && vitest run",
+    "services:up": "docker compose -f infra/compose.yaml up -d",
+    "services:stop": "docker compose -f infra/compose.yaml stop",
+    "services:down": "docker compose -f infra/compose.yaml down"
   },
   "dependencies": {
     "next": "16.2.12",
+    "pg": "^8.23.1",
     "react": "19.2.4",
     "react-confetti": "^6.4.0",
     "react-dom": "19.2.4"
@@ -21,8 +25,10 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^24.19.4",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitest/eslint-plugin": "1.6.27",
     "eslint": "^9",
     "eslint-config-next": "16.2.12",
     "husky": "^9.1.7",
